@@ -1,10 +1,62 @@
-html<!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
-  <title>Unit 4 Practical</title>
+<title>Simple Calculator</title>
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    margin-top: 50px;
+}
+input {
+    padding: 10px;
+    margin: 5px;
+    font-size: 18px;
+}
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+</style>
 </head>
 <body>
-  <h1>Unit 4 Practical</h1>
-  <p>Hello, this is my fourth practical page.</p>
+
+<h1>Simple Calculator</h1>
+
+<input type="number" id="num1" placeholder="Enter first number"><br>
+<input type="number" id="num2" placeholder="Enter second number"><br>
+
+<button onclick="add()">+</button>
+<button onclick="subtract()">-</button>
+<button onclick="multiply()">*</button>
+<button onclick="divide()">/</button>
+
+<h2 id="result">Result: </h2>
+
+<script>
+function add() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerHTML = "Result: " + (a + b);
+}
+function subtract() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerHTML = "Result: " + (a - b);
+}
+function multiply() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerHTML = "Result: " + (a * b);
+}
+function divide() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerHTML = "Result: " + (a / b);
+}
+</script>
+
 </body>
 </html>
